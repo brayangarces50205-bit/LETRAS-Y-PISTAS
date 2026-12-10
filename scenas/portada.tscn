@@ -1,0 +1,87 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://script/portada.gd" id="1"]
+[ext_resource type="SpriteFrames" path="res://imagenes/robot/animaciones.tres" id="2"]
+
+[sub_resource type="StyleBoxFlat" id="Empezar"]
+bg_color = Color(0.70, 0.89, 0.79, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_left = 12
+corner_radius_bottom_right = 12
+
+[sub_resource type="StyleBoxFlat" id="Hover"]
+bg_color = Color(0.83, 0.96, 0.88, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_left = 12
+corner_radius_bottom_right = 12
+
+[sub_resource type="StyleBoxFlat" id="Foco"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.99, 0.92, 0.67, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_left = 12
+corner_radius_bottom_right = 12
+
+[node name="Portada" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Robot" type="AnimatedSprite2D" parent="."]
+position = Vector2(725, 323)
+scale = Vector2(1.63, 1.63)
+sprite_frames = ExtResource("2")
+animation = &"espera"
+
+[node name="Tema" type="Label" parent="."]
+offset_left = 67.0
+offset_top = 119.0
+offset_right = 482.0
+offset_bottom = 153.0
+theme_override_colors/font_color = Color(0.70, 0.89, 0.79, 1)
+theme_override_font_sizes/font_size = 19
+text = "Ahorcado de aventura"
+
+[node name="Titulo" type="Label" parent="."]
+offset_left = 62.0
+offset_top = 165.0
+offset_right = 510.0
+offset_bottom = 310.0
+theme_override_colors/font_color = Color(0.98, 0.95, 0.91, 1)
+theme_override_font_sizes/font_size = 65
+text = "Letras
+y Pistas"
+
+[node name="Mision" type="Label" parent="."]
+offset_left = 67.0
+offset_top = 354.0
+offset_right = 465.0
+offset_bottom = 427.0
+theme_override_colors/font_color = Color(0.86, 0.81, 0.94, 1)
+theme_override_font_sizes/font_size = 23
+text = "Explora con el robot y resuelve las palabras ocultas en los cubos."
+autowrap_mode = 3
+
+[node name="Empezar" type="Button" parent="."]
+offset_left = 67.0
+offset_top = 458.0
+offset_right = 316.0
+offset_bottom = 525.0
+theme_override_colors/font_color = Color(0.13, 0.17, 0.17, 1)
+theme_override_colors/font_focus_color = Color(0.13, 0.17, 0.17, 1)
+theme_override_colors/font_hover_color = Color(0.13, 0.17, 0.17, 1)
+theme_override_colors/font_pressed_color = Color(0.13, 0.17, 0.17, 1)
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("Empezar")
+theme_override_styles/hover = SubResource("Hover")
+theme_override_styles/pressed = SubResource("Hover")
+theme_override_styles/focus = SubResource("Foco")
+text = "Empezar"

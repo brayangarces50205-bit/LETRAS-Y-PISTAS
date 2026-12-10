@@ -1,0 +1,4 @@
+Cute Platformer Robot — arte por encargo de mayakhan95, distribuido por Foozle.
+Licencia CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Fuente: https://foozlecc.itch.io/cute-platformer-robot
+Fotogramas originales de Idle, Walk y Jump y piezas separadas del paquete ROBOT. Se ajustó la escala y se agruparon las extremidades para seis intentos.

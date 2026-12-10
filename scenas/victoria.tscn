@@ -1,0 +1,134 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://imagenes/robot/animaciones.tres" id="1"]
+
+[sub_resource type="StyleBoxFlat" id="Ficha"]
+bg_color = Color(0.19, 0.15, 0.30, 1)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_left = 22
+corner_radius_bottom_right = 22
+
+[sub_resource type="StyleBoxFlat" id="Principal"]
+bg_color = Color(0.70, 0.89, 0.79, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_left = 12
+corner_radius_bottom_right = 12
+
+[sub_resource type="StyleBoxFlat" id="Hover"]
+bg_color = Color(0.82, 0.95, 0.88, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_left = 12
+corner_radius_bottom_right = 12
+
+[node name="Victoria" type="ColorRect"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.114, 0.090, 0.188, 1)
+
+[node name="Mision" type="Label" parent="."]
+offset_left = 59.0
+offset_top = 104.0
+offset_right = 496.0
+offset_bottom = 143.0
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.71, 0.89, 0.79, 1)
+text = "Misión completada"
+autowrap_mode = 3
+
+[node name="Titulo" type="Label" parent="."]
+offset_left = 54.0
+offset_top = 155.0
+offset_right = 493.0
+offset_bottom = 253.0
+theme_override_font_sizes/font_size = 77
+theme_override_colors/font_color = Color(1, 0.96, 0.90, 1)
+text = "¡Ganaste!"
+autowrap_mode = 3
+
+[node name="Mensaje" type="Label" parent="."]
+offset_left = 59.0
+offset_top = 282.0
+offset_right = 485.0
+offset_bottom = 381.0
+theme_override_font_sizes/font_size = 25
+theme_override_colors/font_color = Color(0.87, 0.82, 0.95, 1)
+text = "Ayudaste al robot a descubrir las 10 palabras de su bitácora."
+autowrap_mode = 3
+
+[node name="Ficha" type="Panel" parent="."]
+offset_left = 510.0
+offset_top = 68.0
+offset_right = 940.0
+offset_bottom = 568.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Ficha")
+
+[node name="Etiqueta" type="Label" parent="."]
+offset_left = 536.0
+offset_top = 91.0
+offset_right = 911.0
+offset_bottom = 125.0
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.71, 0.89, 0.79, 1)
+text = "Último descubrimiento"
+autowrap_mode = 3
+
+[node name="Palabra" type="Label" parent="."]
+offset_left = 536.0
+offset_top = 126.0
+offset_right = 911.0
+offset_bottom = 174.0
+theme_override_font_sizes/font_size = 34
+theme_override_colors/font_color = Color(1, 0.96, 0.90, 1)
+text = "Palabra descubierta"
+autowrap_mode = 3
+
+[node name="Foto" type="TextureRect" parent="."]
+offset_left = 538.0
+offset_top = 178.0
+offset_right = 911.0
+offset_bottom = 435.0
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="Dato" type="Label" parent="."]
+offset_left = 538.0
+offset_top = 452.0
+offset_right = 912.0
+offset_bottom = 540.0
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.87, 0.82, 0.95, 1)
+text = "Aquí aparece el dato de la última palabra."
+autowrap_mode = 3
+
+[node name="Robot" type="AnimatedSprite2D" parent="."]
+position = Vector2(883, 386)
+scale = Vector2(0.46, 0.46)
+sprite_frames = ExtResource("1")
+animation = &"celebrar"
+
+[node name="Repetir" type="Button" parent="."]
+offset_left = 59.0
+offset_top = 405.0
+offset_right = 369.0
+offset_bottom = 464.0
+theme_override_colors/font_color = Color(0.14, 0.18, 0.15, 1)
+theme_override_colors/font_hover_color = Color(0.14, 0.18, 0.15, 1)
+theme_override_colors/font_pressed_color = Color(0.14, 0.18, 0.15, 1)
+theme_override_colors/font_focus_color = Color(0.14, 0.18, 0.15, 1)
+theme_override_styles/normal = SubResource("Principal")
+theme_override_styles/hover = SubResource("Hover")
+theme_override_styles/pressed = SubResource("Hover")
+text = "Jugar de nuevo"
+
+[node name="Volver" type="Button" parent="."]
+offset_left = 59.0
+offset_top = 481.0
+offset_right = 369.0
+offset_bottom = 538.0
+text = "Menú principal"

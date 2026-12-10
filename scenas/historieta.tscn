@@ -1,0 +1,124 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://script/historieta.gd" id="1"]
+[ext_resource type="SpriteFrames" path="res://imagenes/robot/animaciones.tres" id="2"]
+
+[node name="Historieta" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Titulo" type="Label" parent="."]
+offset_left = 40.0
+offset_top = 32.0
+offset_right = 955.0
+offset_bottom = 99.0
+theme_override_font_sizes/font_size = 47
+text = "La misión del robot"
+autowrap_mode = 3
+
+[node name="Marco1" type="ReferenceRect" parent="."]
+offset_left = 46.0
+offset_top = 122.0
+offset_right = 336.0
+offset_bottom = 485.0
+mouse_filter = 2
+border_color = Color(0.50, 0.40, 0.66, 1)
+border_width = 2.0
+editor_only = false
+
+[node name="Titulo1" type="Label" parent="."]
+offset_left = 64.0
+offset_top = 142.0
+offset_right = 313.0
+offset_bottom = 186.0
+theme_override_font_sizes/font_size = 21
+text = "1. El sueño del robot"
+autowrap_mode = 3
+
+[node name="Dialogo1" type="Label" parent="."]
+offset_left = 64.0
+offset_top = 357.0
+offset_right = 313.0
+offset_bottom = 464.0
+theme_override_font_sizes/font_size = 19
+text = "«Quiero explorar planetas, pero me faltan las palabras para completar mi mapa»."
+autowrap_mode = 3
+
+[node name="Marco2" type="ReferenceRect" parent="."]
+offset_left = 355.0
+offset_top = 122.0
+offset_right = 645.0
+offset_bottom = 485.0
+mouse_filter = 2
+border_color = Color(0.50, 0.40, 0.66, 1)
+border_width = 2.0
+editor_only = false
+
+[node name="Titulo2" type="Label" parent="."]
+offset_left = 373.0
+offset_top = 142.0
+offset_right = 622.0
+offset_bottom = 186.0
+theme_override_font_sizes/font_size = 21
+text = "2. Tu misión"
+autowrap_mode = 3
+
+[node name="Dialogo2" type="Label" parent="."]
+offset_left = 373.0
+offset_top = 357.0
+offset_right = 622.0
+offset_bottom = 464.0
+theme_override_font_sizes/font_size = 19
+text = "«¿Me ayudas? Tú guías mis pasos y usas las pistas para resolver cada palabra»."
+autowrap_mode = 3
+
+[node name="Marco3" type="ReferenceRect" parent="."]
+offset_left = 664.0
+offset_top = 122.0
+offset_right = 954.0
+offset_bottom = 485.0
+mouse_filter = 2
+border_color = Color(0.50, 0.40, 0.66, 1)
+border_width = 2.0
+editor_only = false
+
+[node name="Titulo3" type="Label" parent="."]
+offset_left = 682.0
+offset_top = 142.0
+offset_right = 931.0
+offset_bottom = 186.0
+theme_override_font_sizes/font_size = 21
+text = "3. El primer salto"
+autowrap_mode = 3
+
+[node name="Dialogo3" type="Label" parent="."]
+offset_left = 682.0
+offset_top = 357.0
+offset_right = 931.0
+offset_bottom = 464.0
+theme_override_font_sizes/font_size = 19
+text = "«Salta hasta el cubo iluminado. Al tocarlo, encontrarás una palabra para adivinar»."
+autowrap_mode = 3
+
+[node name="Robot" type="AnimatedSprite2D" parent="."]
+position = Vector2(187, 275)
+scale = Vector2(0.75, 0.75)
+sprite_frames = ExtResource("2")
+animation = &"espera"
+autoplay = "espera"
+
+[node name="Continuar" type="Button" parent="."]
+offset_left = 665.0
+offset_top = 518.0
+offset_right = 955.0
+offset_bottom = 581.0
+text = "Comenzar exploración"
+
+[node name="Volver" type="Button" parent="."]
+offset_left = 46.0
+offset_top = 518.0
+offset_right = 303.0
+offset_bottom = 581.0
+text = "Menú principal"
